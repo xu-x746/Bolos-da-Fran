@@ -1,0 +1,229 @@
+/*Cards*/
+.cardRedondo{
+    border: none;
+    font-family: "Quicksand", sans-serif;
+    background-color: rgba(255, 216, 239, 0.726);
+    padding: 0.5% 1% 0.5% 1%;
+    width: 15%;
+    border-radius: 32px;
+}
+
+.cardRedondoETC{
+    border: none;
+    font-family: "Quicksand", sans-serif;
+    background-color: rgba(255, 216, 239, 0.726);
+    padding: 2% 1% 1% 1%;
+    width: 15%;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.card1{
+    width: 80%;
+    padding: 2% 1% 1% 2%;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    background: rgba(241, 122, 216, 0.555);
+}
+
+.card2{
+    background-color: rgba(185, 113, 164, 0.438);
+    padding: 2% 1% 1% 2%;
+    border-radius: 16px;
+}
+/*Letras*/
+
+.logo {
+  font-size: 230%;
+}
+
+.logoGrande{
+  font-family: "Poppins", sans-serif;
+  font-size: 550%;    
+  margin: 1% 0 0 0;
+}
+
+.cursiva{
+    font-family: "Dancing Script", cursive;
+}
+
+.degradeRosaRoxo{
+    background: linear-gradient(to right, rgb(218, 143, 214), rgb(214, 109, 255));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.degradeRosaForteRoxo{
+    background: linear-gradient(to right, rgb(255, 109, 153),  rgb(255, 109, 194), rgb(198, 55, 255));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.degradeRosaForteRoxoForte{
+    background: linear-gradient(to right, rgb(255, 109, 153),  rgb(189, 109, 255), rgb(121, 26, 209));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.degradeVermelhoForteLaranjaForte{
+    background: linear-gradient(to right, rgb(255, 26, 26),  rgb(150, 25, 25), rgb(92, 34, 0));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/*Titulos*/
+
+.degradeRosaForteRoxoForteT{
+    background: linear-gradient(to right, rgb(255, 109, 153),  rgb(189, 109, 255), rgb(121, 26, 209));
+}
+
+.degradeRosaForteRoxoT{
+    background: linear-gradient(to right, rgb(255, 109, 153),  rgb(255, 109, 194), rgb(198, 55, 255));
+}
+
+.degradeRosaRoxoT{
+    background: linear-gradient(to right, rgb(218, 143, 214), rgb(214, 109, 255));
+}
+
+/*Cardapio*/
+
+.massa {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+p.cardapio{
+    width: 40%;
+}
+
+.direita{
+    display: flex;
+    justify-content: right;
+    width: 20%;
+    margin: 2%;
+}
+
+img.bolos{
+    width: 25%;
+    height: 5%;
+    float: left;
+    border-radius: 50%;
+    margin: 0 50px 0 0;
+    border: solid black 1px;
+}
+
+.card{
+    font-family: "Quicksand", sans-serif;
+    background-color: rgba(255, 216, 239, 0.726);
+    padding: 2% 1% 2% 1%;
+    border-radius: 0 0 32px 32px;
+    display: flex;
+    align-items: center;
+    margin: 0 0 12px 0;
+    font-size: large;
+    font-weight: 400;
+}
+
+.cardG{
+    font-family: "Quicksand", sans-serif;
+    background-color: rgba(122, 49, 92, 0.726);
+    padding: 2% 1% 2% 1%;
+    border-radius: 32px 32px 0 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.e{
+    margin: 0 0 0 1%;
+}
+
+.d{
+    margin: 0 1% 0 0;
+}
+
+/*Icone*/
+
+.icone{
+    width: 5%;
+    height: 5%;
+    border-radius: 5%;
+}
+
+/*Cadastro*/
+
+.cadastro{
+    width: 40%;
+    padding: 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 8px 25px rgba(100, 50, 120, 0.15);
+}
+
+.cadastroTitulo{
+    padding: 30px;
+    background: linear-gradient(to left, rgb(172, 23, 147), rgb(131, 35, 134), rgb(255, 0, 234));
+    border-radius: 12px 12px 0 0;
+    width: 40%;
+    margin: 0;
+}
+
+.corpoCadastro{
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.botaoCadastro{
+    width: 90%;
+    padding: 12px;
+    margin: 6px 0;
+
+    border: none;
+    border-radius: 10px;
+
+    outline: none;
+}
+
+.enviarCadastro{
+    padding: 2%;
+    width: 50%;
+    margin: 5% 0 0 0;
+    border-radius: 10%;
+    border: none;
+    background: radial-gradient(rgb(255, 115, 138), rgb(255, 131, 152), rgb(180, 73, 230));
+}
+
+.iconeCadastro{
+    float: right;
+    width: 20%;
+    height: 20%;
+    border-radius: 50%;
+}
+
+/*Descrição*/
+
+.descricao{
+    width: 25%;
+    border-radius: 12px;
+    border: none;
+    padding: 0.5%;
+}

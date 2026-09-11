@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(135deg, #f8e1f8, #FFB6C1, #EE82EE);
+  padding: 2% 7% 2% 7%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Poppins", sans-serif;
+}
+
+h2{
+    font-size: 200%;
+    margin: 0 0 2% 0;
+}
+
+h4{
+    font-weight: 200;
+}
+
+p {
+  font-family: "Quicksand", sans-serif;
+}
+
+header {
+    background: linear-gradient(
+        135deg,
+        #f8e1f8cc,
+        #ffb6c1da,
+        #ee82eed8
+    );
+
+    padding: 15px 20px;
+    margin: -1% -1% 2% -2%;
+
+    position: sticky;
+    top: 4px;
+    z-index: 1000;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+}
+
+footer{
+  position: sticky;
+  bottom: 5px;
+  height: 2%;
+  padding: 1%;
+  background: linear-gradient(to bottom, rgba(247, 0, 255, 0.658), rgba(255, 192, 229, 0.692), #ee82eea8);
+  border-radius: 14px;
+}

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+  <head>
+
+    <title>Cardapio</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icone.PNG">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+<header>
+
+    <div class="logo">
+        <img src="icone.PNG" class="icone">
+        Bolos da Fran
+    </div>
+
+    <nav>
+        <button onclick="irPara('home.html')" class="degradeRosaRoxoT">Home</button>
+        <button onclick="irPara('cardapio.html')" class="degradeRosaRoxoT">Cardápio</button>
+        <button onclick="irPara('sobre.html')" class="degradeRosaRoxoT">Sobre</button>
+    </nav>
+
+</header>
+    <div class="cardRedondo letraRosa">❤ Feitos com amor</div>
+    <div class="logoGrande degradeRosaForteRoxoForte" style="margin: 0 0 24px 0;">Cardápio</div>
+
+<div class="cardG" data-id="1" data-nome="Ninho">
+    <h3>Ninho-13R$</h3>
+</div>
+<div class="card">
+    <img src="ninho.PNG" class="bolos">
+    <p class="cardapio">Massa de baunilha, fofinha acompanhada com um recheio cremoso de Ninho, trazendo aquele sabor delicado e marcante do leite em pó. Perfeito para quem ama um doce bem cremoso(Ninho de verdade)</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(1, -1)" class="e">−</button>
+    <span id="qtd-1">0</span>
+    <button onclick="alterarQuantidade(1, 1)" class="d">+</button>
+    </div>
+</div>
+
+<div class="cardG" data-id="2" data-nome="Brigadeiro Branco">
+    <h3>Brigadeiro Branco-13R$</h3>
+</div>
+<div class="card">
+    <img src="brigadeiro-branco.PNG" class="bolos">
+    <p class="cardapio">Massa de baunilha macia com cobertura de brigadeiro branco supercremoso, feito para quem prefere um sabor mais suave, delicado e irresistível(Com barra de chocolate branco)</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(2, -1)" class="e">−</button>
+    <span id="qtd-2">0</span>
+    <button onclick="alterarQuantidade(2, 1)" class="d">+</button>
+    </div>
+</div>
+
+<div class="cardG" data-id="3" data-nome="Ninho com geleia de morango">
+    <h3>Ninho com geleia de morango-13R$</h3>
+</div>
+<div class="card">
+    <img src="geleia.PNG" class="bolos">
+    <p class="cardapio">A combinação perfeita entre o creme de Ninho, suave e cremoso, e uma deliciosa geleia de morango, trazendo um toque frutado e levemente azedo que no fim equilibra o doce. Uma opção irresistível(Uso de geleia caseira)</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(3, -1)" class="e">−</button>
+    <span id="qtd-3">0</span>
+    <button onclick="alterarQuantidade(3, 1)" class="d">+</button>
+    </div>
+</div>
+
+<div class="cardG" data-id="4" data-nome="Brigadeiro">
+    <h3>Brigadeiro-13R$</h3>
+</div>
+<div class="card">
+    <img src="brigadeiro.PNG" class="bolos">
+    <p class="cardapio">Massa fofinha e saborosa, com um delicioso brigadeiro cremoso de chocolate por cima juntamente com granulado. Uma opção clássica, intensa e perfeita para quem ama chocolate(Feito de chocolate meio amargo)</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(4, -1)" class="e">−</button>
+    <span id="qtd-4">0</span>
+    <button onclick="alterarQuantidade(4, 1)" class="d">+</button>
+    </div>
+</div>
+
+<div class="cardG" data-id="5" data-nome="Dois Amores">
+    <h3>Dois Amores-13R$</h3>
+</div>
+<div class="card">
+    <img src="dois-amores.PNG" class="bolos">
+    <p class="cardapio">Massa de baunilha com chocolate, com uma deliciosa calda de chocolate branco e brigadeiro</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(5, -1)" class="e">−</button>
+    <span id="qtd-5">0</span>
+    <button onclick="alterarQuantidade(5, 1)" class="d">+</button>
+    </div>
+</div>
+
+<div class="cardG" data-id="6" data-nome="Oreo">
+    <h3>Oreo-13R$</h3>
+</div>
+<div class="card">
+    <img src="Oreo.PNG" class="bolos">
+    <p class="cardapio">Brigadeiro de Oreo simplesmente impossível resistir (massa de chocolate ou baunilha, escolha na descrição)</p>
+    <div class="direita">
+    <div class="massa">
+        <span>🍫</span>
+
+        <button onclick="alterarMassa(6, 'Chocolate', -1)">
+            −
+        </button>
+
+        <span id="oreo-chocolate">0</span>
+
+        <button onclick="alterarMassa(6, 'Chocolate', 1)">
+            +
+        </button>
+    </div>
+
+
+    <div class="massa">
+        <span>🍦</span>
+
+        <button onclick="alterarMassa(6, 'Baunilha', -1)">
+            −
+        </button>
+
+        <span id="oreo-baunilha">0</span>
+
+        <button onclick="alterarMassa(6, 'Baunilha', 1)">
+            +
+        </button>
+    </div>
+    </div>
+</div>
+
+
+<div class="cardG" data-id="7" data-nome="Maracuja">
+    <h3>Maracujá-13R$</h3>
+</div>
+<div class="card">
+    <img src="Maracuja.PNG" class="bolos">
+    <p class="cardapio">Brigadeiro de maracujá, que traz aquele equilíbrio perfeito entre o chocolate e o azedinho do maracujá(massa de chocolate ou baunilha, escolha na descrição)</p>
+    <div class="direita">
+    <div class="massa">
+        <span>🍫</span>
+
+        <button onclick="alterarMassa(7, 'Chocolate', -1)">
+            −
+        </button>
+
+        <span id="maracuja-chocolate">0</span>
+
+        <button onclick="alterarMassa(7, 'Chocolate', 1)">
+            +
+        </button>
+    </div>
+
+
+    <div class="massa">
+        <span>🍦</span>
+
+        <button onclick="alterarMassa(7, 'Baunilha', -1)">
+            −
+        </button>
+
+        <span id="maracuja-baunilha">0</span>
+
+        <button onclick="alterarMassa(7, 'Baunilha', 1)">
+            +
+        </button>
+    </div>
+    </div>
+</div>
+
+<div class="cardG" data-id="8" data-nome="Prestigio">
+    <h3>Prestigio-13R$</h3>
+</div>
+<div class="card">
+    <img src="prestigio.png" class="bolos">
+    <p class="cardapio">Massa de chocolate fofinha com cobertura de chocolate meio amargo, creme de coco e finalizado com coco ralado</p>
+    <div class="direita">
+    <button onclick="alterarQuantidade(8, -1)" class="e">−</button>
+    <span id="qtd-8">0</span>
+    <button onclick="alterarQuantidade(8, 1)" class="d">+</button>
+    </div>
+</div>
+
+
+<div class="observacao">
+    <h3>Alguma observação?</h3>
+
+    <textarea
+        id="observacaoPedido"
+        placeholder="Digite alguma observação sobre o pedido. EX: Tirar algum ingrediente"
+        rows="4"></textarea>
+</div>
+<footer>    
+<button onclick="enviarPedido()" class="cardRedondo degradeRosaForteRoxoForteT">
+    Fazer pedido
+</button>
+</footer>
+    <script src="script.js"></script>
+  </body>
+
+</html>

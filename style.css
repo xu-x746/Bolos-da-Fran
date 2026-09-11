@@ -1,0 +1,328 @@
+@import url(padronização.css);
+@import url(classes.css);
+@import url(Cores-Fontes.css);
+@import url(botoes.css);
+@import url(ids.css);
+
+/* =========================
+   CELULAR
+   ========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 5% 4%;
+    }
+
+    /* Cadastro */
+
+    .corpoCadastro {
+        padding: 0;
+        min-height: 100vh;
+    }
+
+    .cadastro {
+        width: 85%;
+        padding: 25px 20px;
+        box-sizing: border-box;
+        border-radius: 0 0 20px 20px;
+    }
+
+    .cadastroTitulo {
+        width: 85%;
+        box-sizing: border-box;
+        padding: 15px 10px;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .botaoCadastro {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Textos */
+
+    h2 {
+        font-size: 150%;
+    }
+
+    /* Logo */
+
+    .logoGrande {
+        font-size: 300%;
+    }
+
+    /* Cards */
+
+    .cardRedondo,
+    .cardRedondoETC {
+        width: 85%;
+    }
+
+    .card1 {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    /* Imagens dos bolos */
+
+    img.bolos {
+        width: 30%;
+        height: auto;
+        margin-right: 20px;
+    }
+
+}
+
+/* =========================
+   CARDÁPIO - CELULAR
+   ========================= */
+
+@media (max-width: 600px) {
+
+    /* Título de cada bolo */
+    .cardG {
+        width: 90%;
+        margin: 0 auto;
+        box-sizing: border-box;
+        padding: 18px 10px;
+        text-align: center;
+    }
+
+    .cardG h3 {
+        font-size: 22px;
+        margin: 0;
+    }
+
+
+    /* Card com imagem + descrição + botões */
+    .card {
+        width: 90%;
+        margin: 0 auto 15px auto;
+        box-sizing: border-box;
+
+        display: grid;
+
+        grid-template-columns: 105px 1fr;
+
+        align-items: center;
+
+        gap: 15px;
+
+        padding: 20px 15px;
+
+        font-size: 17px;
+    }
+
+
+    /* Imagem */
+    img.bolos {
+        width: 100px;
+        height: 100px;
+
+        object-fit: cover;
+
+        margin: 0;
+
+        float: none;
+    }
+
+
+    /* Descrição */
+    p.cardapio {
+        width: auto;
+        margin: 0;
+
+        line-height: 1.4;
+
+        text-align: left;
+    }
+
+
+    /* Área dos botões */
+    .direita {
+        grid-column: 1 / -1;
+
+        width: 100%;
+
+        margin: 10px 0 0 0;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 5px;
+    }
+
+
+    /* Botões */
+    .direita button {
+        margin: 0;
+
+        min-width: 42px;
+        min-height: 38px;
+
+        padding: 5px 8px;
+
+        font-size: 16px;
+    }
+
+
+    /* Número da quantidade */
+    .direita span {
+        min-width: 20px;
+
+        text-align: center;
+
+        font-weight: bold;
+    }
+
+
+    /* =========================
+       OBSERVAÇÃO
+       ========================= */
+
+    .observacao {
+        width: 90%;
+        margin: 30px auto;
+
+        box-sizing: border-box;
+    }
+
+    .observacao h3 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    #observacaoPedido {
+        width: 100%;
+        box-sizing: border-box;
+
+        min-height: 110px;
+
+        padding: 10px;
+
+        font-family: "Quicksand", sans-serif;
+        font-size: 16px;
+
+        resize: vertical;
+    }
+
+
+    /* =========================
+       BOTÃO FAZER PEDIDO
+       ========================= */
+
+    footer {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    footer button {
+        width: 85%;
+        box-sizing: border-box;
+
+        margin: 10px auto 30px;
+
+        font-size: 18px;
+    }
+}
+
+
+    body {
+        padding: 2% 4%;
+    }
+
+
+    /* =========================
+       HEADER
+       ========================= */
+
+    header {
+        margin: 0 0 20px 0;
+
+        padding: 12px;
+
+        flex-direction: column;
+
+        gap: 8px;
+
+        position: sticky;
+        top: 4px;
+    }
+
+
+    /* Logo */
+
+    .logo {
+        font-size: 30px;
+
+        text-align: center;
+
+        width: 100%;
+    }
+
+
+    /* Ícone */
+
+    .icone {
+        width: 30px;
+        height: 30px;
+
+        vertical-align: middle;
+    }
+
+
+    /* Menu */
+
+    nav {
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        gap: 5px;
+    }
+
+
+    /* Botões do menu */
+
+    button.vazio {
+        font-size: 15px;
+
+        margin: 0;
+
+        padding: 7px 10px;
+    }
+
+
+    footer {
+        position: sticky;
+        bottom: 5px;
+
+        width: 100%;
+
+        box-sizing: border-box;
+
+        padding: 8px;
+
+        display: flex;
+        justify-content: center;
+    }
+
+    footer button {
+        width: 90%;
+
+        margin: 0 auto;
+
+        font-size: 18px;
+    }
